@@ -1,0 +1,22 @@
+{
+  "threshold": 0.15,
+  "sample_rate": 16000,
+  "block_size": 1024,
+  "cooldown": 2.0,
+  "record_seconds": 4,
+  "janela_ativa": 10.0,
+  "whisper_model": "base",
+  "language": "pt",
+  "palavras_caixa": [
+    "caixa", "caixa de som", "alto-falante", "alto falante",
+    "speaker", "som", "autofalante", "externo"
+  ],
+  "palavras_fone": [
+    "fone", "headphone", "fone de ouvido", "headset",
+    "auricular", "interno", "ouvido", "mchose"
+  ],
+  "acoes": {
+    "trocar_para_caixa": "trocar_para_caixa.bat",
+    "trocar_para_fone":  "trocar_para_fone.bat"
+  }
+}
